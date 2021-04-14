@@ -1,9 +1,5 @@
 # Build
 
-You must run on **x64** Linux machine.
-
-If you want to make Linux assets on other platform with electron.build server, use `electron-build` manually.
-
 **Strongly recommend to use yarn, not npm**
 
 ```sh
@@ -11,8 +7,9 @@ git clone https://github.com/cutls/TheDesk
 cd TheDesk/app
 yarn install
 
-yarn build
+yarn build --linux
 ```
+`--linux` option has no effect when running on Linux.
 
 ## Options
 
