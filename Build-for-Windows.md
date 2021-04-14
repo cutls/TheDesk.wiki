@@ -1,5 +1,3 @@
-# Build
-
 **Strongly recommend to use yarn, not npm**
 
 ```sh
