@@ -7,7 +7,7 @@ git clone https://github.com/cutls/TheDesk
 cd TheDesk/app
 yarn install
 
-yarn build
+yarn build --unnotarize
 ```
 
 ### Restriction with macOS build
