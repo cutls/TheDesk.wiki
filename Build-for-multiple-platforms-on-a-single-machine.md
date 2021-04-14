@@ -1,10 +1,13 @@
 ```
-yarn build --windows --linux
+yarn build --windows
 ```
-to build for Windows and linux on a single process.
+to make assets for Windows on other OS.
 
-macOS build cannot be made on other platform.
+```
+yarn build --linux
+```
+to make assets for Linux on other OS.
 
-## macOS option
+In default, your OS-self build is automatically made. To skip, run with `--skipWindows`, `--skipLinux`, `--skipMacOS`
 
-If `--skipMacOS` is not provided, your `--linux` or `--windows` options are processed but additionally macOS build will be made.
+macOS assets cannot be made on other OS.
