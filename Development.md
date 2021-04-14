@@ -1,6 +1,4 @@
-# Development
-
- to launch developer version with console(if close dev mode, you may press Ctrl+C twice.)
+to launch developer version with console(if close dev mode, you may press Ctrl+C twice.)
 
 **Strongly recommend to use yarn, not npm**
 
