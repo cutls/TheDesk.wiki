@@ -25,7 +25,8 @@ Run `yarn build --someOption`
 ### List
 
 * `onlyStore`  
-Snapcraft assets(without update check)
+Snapcraft assets(without update check)  
+.deb, .zip assets made with this command also do not check update.
 * `withStore`  
 Snapcraft assets(without update check) assets and normal version
 
