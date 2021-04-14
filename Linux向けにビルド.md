@@ -1,9 +1,5 @@
 # ビルド
 
-Linux x64マシン上で実行してください。
-
-electron.buildサーバを用いて他の環境からLinuxアセットを生成したい場合、`electron-build`コマンドを使用してください。
-
 **Yarnを使用してください。npmは使用しないでください。**
 
 ```sh
@@ -11,8 +7,10 @@ git clone https://github.com/cutls/TheDesk
 cd TheDesk/app
 yarn install
 
-yarn build
+yarn build --linux
 ```
+
+`--linux`はLinuxマシン上で実行する場合省略可能です。
 
 ## オプション
 
