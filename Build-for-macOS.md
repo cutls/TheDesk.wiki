@@ -14,4 +14,17 @@ yarn build
 
 Requires XCode(XCode Command Line Tools) to use iTunes NowPlaying
 
-Built assets should be notarized after building by expensive Apple Developer user. To disable it, see `app/build/notarize.js` (beta)
+Built assets should be notarized after building by expensive Apple Developer user. To disable it, run with `--unnotarize`
+
+## Options
+
+### Usage
+
+you add option `someOption`...
+
+Run `yarn build --someOption`
+
+### List
+
+* `unnotarize`  
+Without notarize
