@@ -1,7 +1,5 @@
 # Build
 
-You must run on Windows machine.
-
 **Strongly recommend to use yarn, not npm**
 
 ```sh
@@ -9,8 +7,10 @@ git clone https://github.com/cutls/TheDesk
 cd TheDesk/app
 yarn install
 
-yarn build
+yarn build --windows
 ```
+
+`--windows` option has no effect when running on Windows.
 
 ## Options
 
