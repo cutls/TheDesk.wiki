@@ -29,7 +29,7 @@ Microsoft Store or choco assets(without update check) assets and normal version
 * `withIa32`  
 ia32 build on x64 system(**available on x64 system**)
 * `withArm64`(beta)  
-arm64 build on x64, ia32 system
+arm64 build on x64 system
 
 ### Example
 
@@ -47,6 +47,7 @@ arm64 build on x64, ia32 system
 |  `yarn build --withIa32 --withStore --withArm64`  |  x64  |  ✅  |  ✅  |  ✅  |  ✅  |  ✅  |
 
 ### Preset
+The left side command has the same meaning of the right side.
 
 `yarn build:all`: `yarn build --withStore --withIa32 --withArm64`  
 `yarn build:all:x64`: `yarn build --withStore`  
