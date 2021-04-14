@@ -1,7 +1,5 @@
 # ビルド
 
-Windowsマシン上で実行してください。
-
 **Yarnを使用してください。npmは使用しないでください。**
 
 ```sh
@@ -9,8 +7,11 @@ git clone https://github.com/cutls/TheDesk
 cd TheDesk/app
 yarn install
 
-yarn build
+yarn build --windows
 ```
+
+`--windows`はWindowsで実行するとき省略可能です。
+
 
 ## オプション
 
