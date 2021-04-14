@@ -1,5 +1,3 @@
-# Build
-
 You must run on macOS machine.
 
 ```sh
