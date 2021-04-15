@@ -21,4 +21,4 @@ Click to download with [Creative Commons BY-NC-SA](https://creativecommons.org/l
 
 [<img src="https://thedesk.top/img/thinking.svg" height="100">](https://thedesk.top/img/thinking.svg)
 [<img src="https://thedesk.top/img/top.png" height="100">](https://thedesk.top/img/top.png)
-[![Download from TheDesk Official Website](https://thedesk.top/img/dlfrom-thedesk.svg?5)](https://thedesk.top/img/dlfrom-thedesk.svg)
+[![Download from TheDesk Official Website](https://thedesk.top/img/dlfrom-thedesk.svg?7)](https://thedesk.top/img/dlfrom-thedesk.svg)
