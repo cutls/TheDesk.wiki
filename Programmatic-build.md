@@ -6,7 +6,7 @@ const options = {}
 build(options)
 ```
 
-Command line option is also use for programmatic build.
+Command line option can be also used for programmatic build.
 For example, to add `onlyStore` option,
 ```ts
 const options = {
