@@ -8,6 +8,16 @@ yarn install
 yarn build --unnotarize
 ```
 
+### Apple Silicon support
+
+Build for Apple Silicon is automatically made when your device is Apple Silicon installed.
+
+`--withArm64`(or `yarn build:all`) to build on Intel x64 devices.
+
+Apple Silicon devices also make build for Intel x64. To skip this, use `--skipX64`
+
+**build for Apple Silicon is not notarized**
+
 ### Restriction with macOS build
 
 Requires XCode(XCode Command Line Tools) to use iTunes NowPlaying
