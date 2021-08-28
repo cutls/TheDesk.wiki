@@ -10,6 +10,14 @@ yarn install
 yarn build --unnotarize
 ```
 
+### Apple Silicon向けビルド
+
+Apple Silicon搭載デバイスであれば、自動的に作成されます。
+
+Intel x64 CPU搭載デバイスでは、`--withArm64`を使用してください。(`yarn build:all`でもビルドします)
+
+Apple Silicon搭載デバイスであっても、Intel x64向けのビルドを作成します。これをスキップするためには`--skipX64`を使用してください。
+
 ### 制限
 
 完全なビルドにはXCode(XCode Command Line Tools)が必要です。無いままビルドした場合でもおそらくビルドは完了しますが、iTunesのNowPlayingが利用できません。
