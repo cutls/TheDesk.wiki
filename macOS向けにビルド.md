@@ -10,7 +10,7 @@ yarn install
 yarn build --unnotarize
 ```
 
-### Apple Silicon向けビルド
+### Apple Silicon向けビルド(beta)
 
 Apple Silicon搭載デバイスであれば、自動的に作成されます。
 
