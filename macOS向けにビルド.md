@@ -10,7 +10,9 @@ yarn install
 yarn build --unnotarize
 ```
 
-universalパッケージとしてビルドされるため、x64(Intel Mac)でもarm64(M1 Mac)でもネイティブに動作します。
+universalパッケージとしてビルドされるため、x64(Intel Mac)でもarm64(M1 Mac)でもネイティブに動作します。(`--skipUniversal`で作成しません)
+
+`--withX64`や`--withArm64`でそれぞれ専用のパッケージを作成できます。
 
 ### 制限
 
