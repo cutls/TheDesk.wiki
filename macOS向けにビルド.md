@@ -10,13 +10,7 @@ yarn install
 yarn build --unnotarize
 ```
 
-### Apple Silicon向けビルド(beta)
-
-Apple Silicon搭載デバイスであれば、自動的に作成されます。
-
-Intel x64 CPU搭載デバイスでは、`--withArm64`を使用してください。(`yarn build:all`でもビルドします)
-
-Apple Silicon搭載デバイスであっても、Intel x64向けのビルドを作成します。これをスキップするためには`--skipX64`を使用してください。
+universalパッケージとしてビルドされるため、x64(Intel Mac)でもarm64(M1 Mac)でもネイティブに動作します。
 
 ### 制限
 
