@@ -8,13 +8,7 @@ yarn install
 yarn build --unnotarize
 ```
 
-### Apple Silicon support(beta)
-
-Build for Apple Silicon is automatically made when your device is Apple Silicon installed.
-
-`--withArm64`(or `yarn build:all`) to build on Intel x64 devices.
-
-Apple Silicon devices also make build for Intel x64. To skip this, use `--skipX64`
+It builds as a universal package, so run natively both on x64(intel Mac) and arm64(M1 Mac)
 
 ### Restriction with macOS build
 
