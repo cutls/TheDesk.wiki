@@ -8,7 +8,9 @@ yarn install
 yarn build --unnotarize
 ```
 
-It builds as a universal package, so run natively both on x64(intel Mac) and arm64(M1 Mac)
+It builds as a universal package, so run natively both on x64(intel Mac) and arm64(M1 Mac). To skip, use `--skipUniversal`
+
+`--withX64` and `--withArm64` gives you only for the choosen system.
 
 ### Restriction with macOS build
 
