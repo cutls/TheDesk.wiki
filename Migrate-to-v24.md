@@ -1,1 +1,1 @@
-If you have already built ~v23.1.0, please run `rm -f view/*/main.js`, `rm -f view/*/setting.vue.js`
+If you have already built ~v23.1.0, please run `rm -f view/*/main.js`, `rm -f view/*/setting.vue.js` at `app`
